@@ -2,12 +2,17 @@
 left to right direction
 
 actor Student
+actor Teacher
+actor Staff
 
 rectangle "el-Campus" {
     usecase "小テスト" as UC1
     usecase "お知らせ閲覧" as UC2
     usecase "課題提出" as UC3
     usecase "授業資料閲覧" as UC4
+    usecase "課題作成" as UC9
+    usecase "小テスト作成" as UC10
+    usecase "授業資料登録" as UC11
 }
 
 rectangle "UNIVERSAL PASSPORT" {
@@ -15,6 +20,9 @@ rectangle "UNIVERSAL PASSPORT" {
     usecase "成績確認" as UC6
     usecase "履修登録" as UC7
     usecase "休講情報確認" as UC8
+    usecase "成績登録" as UC12
+    usecase "時間割登録" as UC13
+    usecase "休講情報登録" as UC14
 }
 
 Student --> UC1
@@ -25,5 +33,13 @@ Student --> UC5
 Student --> UC6
 Student --> UC7
 Student --> UC8
+
+Teacher --> UC9
+Teacher --> UC10
+Teacher --> UC11
+Teacher --> UC12
+
+Staff --> UC13
+Staff --> UC14
 
 @enduml
